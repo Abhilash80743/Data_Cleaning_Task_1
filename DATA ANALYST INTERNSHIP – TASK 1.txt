@@ -1,0 +1,49 @@
+DATA ANALYST INTERNSHIP – TASK 1
+Task Name: Data Cleaning and Preprocessing
+
+Name: Chintirala Abhilash
+
+Objective
+
+The main goal of this task is to clean and prepare a raw dataset by identifying and fixing missing values, removing duplicate rows, standardizing text formats, and correcting data types so that the dataset becomes ready for analysis.
+
+Tools Used
+
+Python (Pandas)
+
+Google Colab
+
+Dataset Used
+
+Mall Customer Segmentation Data (Kaggle)
+
+Steps Performed
+
+Imported the dataset into Google Colab using pandas.
+
+Checked for missing values and confirmed that there were none.
+
+Removed duplicate rows from the dataset.
+
+Standardized the text format in the Gender column.
+
+Renamed column headers to lowercase and replaced spaces with underscores.
+
+Verified and corrected data types where required.
+
+Saved the cleaned dataset as Mall_Customers_Cleaned.csv.
+
+Summary of Changes
+Issue	Action Taken
+Missing Values	None found
+Duplicates	Removed
+Text Format	Standardized Gender column
+Column Names	Renamed to lowercase with underscores
+Data Types	Verified and corrected
+Result
+
+The dataset has been successfully cleaned and saved as Mall_Customers_Cleaned.csv. It is now ready for further analysis or visualization.
+
+Learning Outcome
+
+From this task, I learned how to clean and preprocess data using Python and Pandas. I understood how to detect and handle missing values, remove duplicates, fix inconsistent text and data types, and prepare a clean dataset suitable for analysis.
